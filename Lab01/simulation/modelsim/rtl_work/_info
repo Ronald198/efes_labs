@@ -1,0 +1,92 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab01/simulation/modelsim
+Eproject1
+Z1 w1795996027
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+R0
+Z4 8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab01/project1.vhd
+Z5 FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab01/project1.vhd
+l0
+L4
+VPNO@0V2CI6DRSOS5knL`70
+!s100 Eg_mJfC09]=6M9eL6GFU81
+Z6 OV;C;10.5b;63
+31
+Z7 !s110 1795996571
+!i10b 1
+Z8 !s108 1795996571.000000
+Z9 !s90 -reportprogress|300|-93|-work|work|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab01/project1.vhd|
+Z10 !s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab01/project1.vhd|
+!i113 1
+Z11 o-93 -work work
+Z12 tExplicit 1 CvgOpt 0
+Artl
+R2
+R3
+DEx4 work 8 project1 0 22 PNO@0V2CI6DRSOS5knL`70
+l12
+L11
+Voz6QIl^igLSeU>obD6>V20
+!s100 Q2_d?:>jY0E]WWTm]2^bV2
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Etestbench
+Z13 w1795996528
+Z14 DPx4 ieee 15 std_logic_arith 0 22 [G314=:2zXJ`VORJe1J@Z1
+Z15 DPx4 ieee 18 std_logic_unsigned 0 22 ;eZjO2D4ZDz<]0>8AL<ne1
+R2
+R3
+R0
+Z16 8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab01/tb.vhd
+Z17 FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab01/tb.vhd
+l0
+L6
+VjmA>f2L[agKQgo8S]za2U2
+!s100 lhhM@49VF;bTW]?VEkZZe3
+R6
+31
+R7
+!i10b 1
+R8
+Z18 !s90 -reportprogress|300|-93|-work|work|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab01/tb.vhd|
+Z19 !s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab01/tb.vhd|
+!i113 1
+R11
+R12
+Astruct
+R14
+R15
+R2
+R3
+DEx4 work 9 testbench 0 22 jmA>f2L[agKQgo8S]za2U2
+l25
+L9
+VM1PF^S[Z7<T3Ln9TK81AS2
+!s100 UAY:7BNJ:EID4IiDVLn@=1
+R6
+31
+R7
+!i10b 1
+R8
+R18
+R19
+!i113 1
+R11
+R12

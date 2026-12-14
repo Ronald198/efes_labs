@@ -1,0 +1,15 @@
+vendor_name = ModelSim
+source_file = 1, C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab01/project1.vhd
+source_file = 1, C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab01/tb.vhd
+source_file = 1, C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab01/constraints.sdc
+source_file = 1, c:/intelfpga_lite/18.1/quartus/libraries/vhdl/ieee/prmtvs_b.vhd
+source_file = 1, c:/intelfpga_lite/18.1/quartus/libraries/vhdl/ieee/prmtvs_p.vhd
+source_file = 1, c:/intelfpga_lite/18.1/quartus/libraries/vhdl/ieee/timing_b.vhd
+source_file = 1, c:/intelfpga_lite/18.1/quartus/libraries/vhdl/ieee/timing_p.vhd
+source_file = 1, C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab01/db/project1.cbx.xml
+design_name = project1
+instance = comp, \y~output\, y~output, project1, 1
+instance = comp, \a~input\, a~input, project1, 1
+instance = comp, \b~input\, b~input, project1, 1
+instance = comp, \y~0\, y~0, project1, 1
+instance = comp, \~QUARTUS_CREATED_GND~I\, ~QUARTUS_CREATED_GND~I, project1, 1

@@ -1,0 +1,2761 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/simulation/modelsim
+valtdq_dqs2_acv_connect_to_hard_phy_cyclonev
+Z1 DXx6 sv_std 3 std 0 22 AD7iAPLo6nTIKk<N0eo=D3
+Z2 !s110 1794344261
+!i10b 1
+!s100 L@LBY8?m2K81I=]<dLF[?0
+I;l>XZ<=PbmE:mW;JA;Cz;0
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+!s105 altdq_dqs2_acv_connect_to_hard_phy_cyclonev_sv_unit
+S1
+R0
+Z4 w1794322187
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altdq_dqs2_acv_connect_to_hard_phy_cyclonev.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altdq_dqs2_acv_connect_to_hard_phy_cyclonev.sv
+L0 19
+Z5 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z6 !s108 1794344261.000000
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altdq_dqs2_acv_connect_to_hard_phy_cyclonev.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altdq_dqs2_acv_connect_to_hard_phy_cyclonev.sv|
+!i113 1
+Z7 o-sv -work nios_hps_system
+Z8 !s92 -sv -work nios_hps_system +incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules
+Z9 tCvgOpt 0
+valtera_avalon_i2c
+Z10 !s110 1794344256
+!i10b 1
+!s100 i;I80YB`l0<cOH0Mh0OXC2
+ILgNh3hIMSgn1AS^cRf[FN0
+R3
+R0
+Z11 w1794322107
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c.v
+Z12 L0 18
+R5
+r1
+!s85 0
+31
+Z13 !s108 1794344256.000000
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c.v|
+!i113 1
+Z14 o-vlog01compat -work nios_hps_system
+Z15 !s92 -vlog01compat -work nios_hps_system +incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules
+R9
+valtera_avalon_i2c_clk_cnt
+R10
+!i10b 1
+!s100 CAQU3PEJGHFhmUSJ9nV@02
+IOZ7:jl4^c`z:6__9lReVM3
+R3
+R0
+R11
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_clk_cnt.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_clk_cnt.v
+R12
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_clk_cnt.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_clk_cnt.v|
+!i113 1
+R14
+R15
+R9
+valtera_avalon_i2c_condt_det
+Z16 !s110 1794344257
+!i10b 1
+!s100 NWHS0:R1WP@@17W[f`AJI0
+IhAhVH?^7Z<Kb`0_eQam[?2
+R3
+R0
+R11
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_condt_det.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_condt_det.v
+R12
+R5
+r1
+!s85 0
+31
+Z17 !s108 1794344257.000000
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_condt_det.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_condt_det.v|
+!i113 1
+R14
+R15
+R9
+valtera_avalon_i2c_condt_gen
+R16
+!i10b 1
+!s100 F?IU54?<EV_ITzfFeG@`Z2
+IT`;=6GRfb2DQG2B1VcC:N0
+R3
+R0
+R11
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_condt_gen.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_condt_gen.v
+R12
+R5
+r1
+!s85 0
+31
+R17
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_condt_gen.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_condt_gen.v|
+!i113 1
+R14
+R15
+R9
+valtera_avalon_i2c_csr
+R10
+!i10b 1
+!s100 _=XDE5_WWD1FP8Djl72V@1
+ICN;HTz1RcC@BDfL0YE?:R1
+R3
+R0
+R11
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_csr.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_csr.v
+R12
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_csr.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_csr.v|
+!i113 1
+R14
+R15
+R9
+valtera_avalon_i2c_fifo
+R16
+!i10b 1
+!s100 K6:GE0kJz4H;LzVG[N3Ao2
+IDWQ4Dc2zNGP_E1m@L6?1M0
+R3
+R0
+R11
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_fifo.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_fifo.v
+R12
+R5
+r1
+!s85 0
+31
+R17
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_fifo.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_fifo.v|
+!i113 1
+R14
+R15
+R9
+valtera_avalon_i2c_mstfsm
+R16
+!i10b 1
+!s100 EoIZ@gjk[7@:RNMP??jE51
+I1Tl9_BO63WC04e32QJ=fK1
+R3
+R0
+R11
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_mstfsm.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_mstfsm.v
+R12
+R5
+r1
+!s85 0
+31
+R17
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_mstfsm.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_mstfsm.v|
+!i113 1
+R14
+R15
+R9
+valtera_avalon_i2c_rxshifter
+R16
+!i10b 1
+!s100 NH?j7@d_^5gIg43`l^N`W3
+I<8cL9[JPoi9LQ?8XPeYaz3
+R3
+R0
+R11
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_rxshifter.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_rxshifter.v
+R12
+R5
+r1
+!s85 0
+31
+R17
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_rxshifter.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_rxshifter.v|
+!i113 1
+R14
+R15
+R9
+valtera_avalon_i2c_spksupp
+R16
+!i10b 1
+!s100 L4Jc3zDI^<U>:e]oA=kFJ0
+I_cHU[8b0P91^BH>fnI3O32
+R3
+R0
+R11
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_spksupp.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_spksupp.v
+R12
+R5
+r1
+!s85 0
+31
+R17
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_spksupp.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_spksupp.v|
+!i113 1
+R14
+R15
+R9
+valtera_avalon_i2c_txout
+R16
+!i10b 1
+!s100 :0U7=ZbJ=6_9QSWgb9VmM1
+IAMBaK;3RM=a1JJ=PPhML_1
+R3
+R0
+R11
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_txout.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_txout.v
+R12
+R5
+r1
+!s85 0
+31
+R17
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_txout.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_txout.v|
+!i113 1
+R14
+R15
+R9
+valtera_avalon_i2c_txshifter
+R16
+!i10b 1
+!s100 ceW5>`_l>2G>TjfE>=9`60
+ITSDX_DcXiGl?lSgdcFhPH2
+R3
+R0
+R11
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_txshifter.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_txshifter.v
+R12
+R5
+r1
+!s85 0
+31
+R17
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_txshifter.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_i2c_txshifter.v|
+!i113 1
+R14
+R15
+R9
+valtera_avalon_sc_fifo
+Z18 !s110 1794344254
+!i10b 1
+!s100 4mK@em][G=j]om3zJIhOc0
+IzkbM>;LhL2@TE9MN_2Cff0
+R3
+R0
+Z19 w1794322153
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_sc_fifo.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_sc_fifo.v
+Z20 L0 21
+R5
+r1
+!s85 0
+31
+Z21 !s108 1794344254.000000
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_sc_fifo.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_sc_fifo.v|
+!i113 1
+R14
+R15
+R9
+valtera_avalon_st_clock_crosser
+Z22 !s110 1794344259
+!i10b 1
+!s100 YbU`iK^TYJ_9Hz`CZekjQ3
+I^ai:T:Am>PddTh1jcia@X3
+R3
+R0
+Z23 w1794322154
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_st_clock_crosser.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_st_clock_crosser.v
+L0 22
+R5
+r1
+!s85 0
+31
+Z24 !s108 1794344259.000000
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_st_clock_crosser.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_st_clock_crosser.v|
+!i113 1
+R14
+R15
+R9
+valtera_avalon_st_handshake_clock_crosser
+R22
+!i10b 1
+!s100 3f<J9K;e[9FU@JKn0^PK?0
+Idmcca^ZMNj5A6LJ]d=R]n1
+R3
+R0
+R23
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_st_handshake_clock_crosser.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_st_handshake_clock_crosser.v
+Z25 L0 24
+R5
+r1
+!s85 0
+31
+Z26 !s108 1794344258.000000
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_st_handshake_clock_crosser.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_avalon_st_handshake_clock_crosser.v|
+!i113 1
+R14
+R15
+R9
+valtera_irq_clock_crosser
+R1
+Z27 !s110 1794344258
+!i10b 1
+!s100 h4R`cF8cBH7NA_@W;Oa@73
+IZmnan=N7Fh0h6=XdaKbnG1
+R3
+!s105 altera_irq_clock_crosser_sv_unit
+S1
+R0
+Z28 w1794322152
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_irq_clock_crosser.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_irq_clock_crosser.sv
+R20
+R5
+r1
+!s85 0
+31
+R26
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_irq_clock_crosser.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_irq_clock_crosser.sv|
+!i113 1
+R7
+R8
+R9
+valtera_mem_if_dll_cyclonev
+R1
+R2
+!i10b 1
+!s100 [9G>WEm;j6E]1F8H81dZV1
+IG34o7fBQ]<m1`=hFhB]A52
+R3
+!s105 altera_mem_if_dll_cyclonev_sv_unit
+S1
+R0
+R4
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_mem_if_dll_cyclonev.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_mem_if_dll_cyclonev.sv
+Z29 L0 23
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_mem_if_dll_cyclonev.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_mem_if_dll_cyclonev.sv|
+!i113 1
+R7
+R8
+R9
+valtera_mem_if_hard_memory_controller_top_cyclonev
+R1
+R2
+!i10b 1
+!s100 PV@kBzX4E7SXn_NC4_1fM3
+Ifh6FY<^;12`X88Nig1V@N1
+R3
+!s105 altera_mem_if_hard_memory_controller_top_cyclonev_sv_unit
+S1
+R0
+R4
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_mem_if_hard_memory_controller_top_cyclonev.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_mem_if_hard_memory_controller_top_cyclonev.sv
+R12
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_mem_if_hard_memory_controller_top_cyclonev.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_mem_if_hard_memory_controller_top_cyclonev.sv|
+!i113 1
+R7
+R8
+R9
+valtera_mem_if_hhp_qseq_synth_top
+R16
+!i10b 1
+!s100 N_QfhY9G55ERAG1GzlAo@2
+I203U=5UWUT35k2CSAi4;e3
+R3
+R0
+R4
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_mem_if_hhp_qseq_synth_top.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_mem_if_hhp_qseq_synth_top.v
+L0 15
+R5
+r1
+!s85 0
+31
+R17
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_mem_if_hhp_qseq_synth_top.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_mem_if_hhp_qseq_synth_top.v|
+!i113 1
+R14
+R15
+R9
+valtera_mem_if_oct_cyclonev
+R1
+R2
+!i10b 1
+!s100 AcnzJmTb5Jz0V@UURnjO60
+IHg]<:e^X6`lSULCa>U8ai0
+R3
+!s105 altera_mem_if_oct_cyclonev_sv_unit
+S1
+R0
+R4
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_mem_if_oct_cyclonev.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_mem_if_oct_cyclonev.sv
+R29
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_mem_if_oct_cyclonev.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_mem_if_oct_cyclonev.sv|
+!i113 1
+R7
+R8
+R9
+valtera_merlin_arb_adder
+R1
+R22
+!i10b 1
+!s100 1Jn[a;@5nZmTN?DFKQNzj2
+IR`8aQAeE4IM;>22JFlO733
+R3
+Z30 !s105 altera_merlin_arbitrator_sv_unit
+S1
+R0
+R23
+Z31 8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_arbitrator.sv
+Z32 FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_arbitrator.sv
+L0 228
+R5
+r1
+!s85 0
+31
+R24
+Z33 !s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_arbitrator.sv|
+Z34 !s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_arbitrator.sv|
+!i113 1
+R7
+R8
+R9
+valtera_merlin_arbitrator
+R1
+R22
+!i10b 1
+!s100 NQTehjm2fNQROUMUzShGa1
+INE0ogZS6InNoba5[l9K7c0
+R3
+R30
+S1
+R0
+R23
+R31
+R32
+L0 103
+R5
+r1
+!s85 0
+31
+R24
+R33
+R34
+!i113 1
+R7
+R8
+R9
+valtera_merlin_burst_adapter
+R1
+Z35 !s110 1794344260
+!i10b 1
+!s100 OCc70X^k:B?GW6i71n`L_3
+I3c[K;GK7F4[H:oQ?=0b@23
+R3
+!s105 altera_merlin_burst_adapter_sv_unit
+S1
+R0
+R23
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_burst_adapter.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_burst_adapter.sv
+R20
+R5
+r1
+!s85 0
+31
+Z36 !s108 1794344260.000000
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_burst_adapter.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_burst_adapter.sv|
+!i113 1
+R7
+R8
+R9
+valtera_merlin_burst_adapter_uncompressed_only
+R1
+R35
+!i10b 1
+!s100 STH]BdUM[JDMJZNJGXCd>0
+I4QbP8]NB`4AA>bilgHgMk0
+R3
+!s105 altera_merlin_burst_adapter_uncmpr_sv_unit
+S1
+R0
+R23
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_burst_adapter_uncmpr.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_burst_adapter_uncmpr.sv
+L0 39
+R5
+r1
+!s85 0
+31
+R36
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_burst_adapter_uncmpr.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_burst_adapter_uncmpr.sv|
+!i113 1
+R7
+R8
+R9
+valtera_merlin_burst_uncompressor
+R1
+R22
+!i10b 1
+!s100 f1?Rb<=9U?R9LJoHl;7>T3
+I3??fENN1F`O4Y@ndN]Gg61
+R3
+!s105 altera_merlin_burst_uncompressor_sv_unit
+S1
+R0
+R19
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_burst_uncompressor.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_burst_uncompressor.sv
+L0 40
+R5
+r1
+!s85 0
+31
+R24
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_burst_uncompressor.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_burst_uncompressor.sv|
+!i113 1
+R7
+R8
+R9
+valtera_merlin_master_agent
+R1
+R2
+!i10b 1
+!s100 _CJm:YX=>U2LQKH;8=@cb0
+IKi2_366BdENN<TnPkSP6j2
+R3
+!s105 altera_merlin_master_agent_sv_unit
+S1
+R0
+R19
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_master_agent.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_master_agent.sv
+Z37 L0 28
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_master_agent.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_master_agent.sv|
+!i113 1
+R7
+R8
+R9
+valtera_merlin_master_translator
+R1
+R2
+!i10b 1
+!s100 NdRk@]3fC2C@V7Rm;dQM31
+IlfU_kN[fHf;jSnf=k;h170
+R3
+!s105 altera_merlin_master_translator_sv_unit
+S1
+R0
+R19
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_master_translator.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_master_translator.sv
+L0 32
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_master_translator.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_master_translator.sv|
+!i113 1
+R7
+R8
+R9
+valtera_merlin_slave_agent
+R1
+R2
+!i10b 1
+!s100 ePZN1d?B062J`OBb?blff3
+IUzI`1n7;b_fm`F46Ch7Ln0
+R3
+!s105 altera_merlin_slave_agent_sv_unit
+S1
+R0
+R19
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_slave_agent.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_slave_agent.sv
+Z38 L0 34
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_slave_agent.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_slave_agent.sv|
+!i113 1
+R7
+R8
+R9
+valtera_merlin_slave_translator
+R1
+R2
+!i10b 1
+!s100 k`9[YAn_dLTkg;GE`mOb61
+IIaj9==zz?gX;_5G_U_C<H3
+R3
+!s105 altera_merlin_slave_translator_sv_unit
+S1
+R0
+R19
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_slave_translator.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_slave_translator.sv
+L0 35
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_slave_translator.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_slave_translator.sv|
+!i113 1
+R7
+R8
+R9
+valtera_merlin_width_adapter
+R1
+R22
+!i10b 1
+!s100 QzdA5DP6CReOTH<9QzODa3
+IJcj:0FQVKgVdII?gN79U_2
+R3
+!s105 altera_merlin_width_adapter_sv_unit
+S1
+R0
+R23
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_width_adapter.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_width_adapter.sv
+Z39 L0 25
+R5
+r1
+!s85 0
+31
+R24
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_width_adapter.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_merlin_width_adapter.sv|
+!i113 1
+R7
+R8
+R9
+valtera_reset_controller
+R18
+!i10b 1
+!s100 z[H_hRO9gO=:^2E3_jWH03
+I4z44Si_fYVhgJzOZ]QR4H0
+R3
+R0
+R28
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_reset_controller.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_reset_controller.v
+L0 42
+R5
+r1
+!s85 0
+31
+R21
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_reset_controller.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_reset_controller.v|
+!i113 1
+R14
+R15
+R9
+valtera_reset_synchronizer
+R18
+!i10b 1
+!s100 oWLYmSO[EOX[G0PgQhZ2=0
+I;f5GzhAJ?1kla7DT]S7E90
+R3
+R0
+R28
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_reset_synchronizer.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_reset_synchronizer.v
+R25
+R5
+r1
+!s85 0
+31
+R21
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_reset_synchronizer.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_reset_synchronizer.v|
+!i113 1
+R14
+R15
+R9
+valtera_std_synchronizer_nocut
+R22
+!i10b 1
+!s100 b8zV2<79GgkNg0GC<P[GJ2
+I2Nmm^n7>A0FcI[6azQ2_J0
+R3
+R0
+R23
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_std_synchronizer_nocut.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_std_synchronizer_nocut.v
+L0 44
+R5
+r1
+!s85 0
+31
+R24
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_std_synchronizer_nocut.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/altera_std_synchronizer_nocut.v|
+!i113 1
+R14
+R15
+R9
+vhps_sdram
+R16
+!i10b 1
+!s100 jbW90WZhb:4iXkRi;gdi^0
+I;QWA8[VI34GdVI=^bog?83
+R3
+R0
+R4
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram.v
+L0 9
+R5
+r1
+!s85 0
+31
+R17
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram.v|
+!i113 1
+R14
+R15
+R9
+vhps_sdram_p0
+R1
+R2
+!i10b 1
+!s100 ^51L0T@9;J3b7;fD0gebL2
+IW5XY<I[<c539XJeBzXDIZ1
+R3
+!s105 hps_sdram_p0_sv_unit
+S1
+R0
+R4
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0.sv
+R12
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0.sv|
+!i113 1
+R7
+R8
+R9
+vhps_sdram_p0_acv_hard_addr_cmd_pads
+R27
+!i10b 1
+!s100 JDiQYD`mV<S3ZbNU2oLkD2
+InZRNck?H7GeTn;LBlP9zb1
+R3
+R0
+R4
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_acv_hard_addr_cmd_pads.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_acv_hard_addr_cmd_pads.v
+Z40 L0 17
+R5
+r1
+!s85 0
+31
+R17
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_acv_hard_addr_cmd_pads.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_acv_hard_addr_cmd_pads.v|
+!i113 1
+R14
+R15
+R9
+vhps_sdram_p0_acv_hard_io_pads
+R27
+!i10b 1
+!s100 SfJ5bje>CFhFCXN8?j91<1
+IUCYAGV]KNMaEBPBO25Pb?3
+R3
+R0
+R4
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_acv_hard_io_pads.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_acv_hard_io_pads.v
+R40
+R5
+r1
+!s85 0
+31
+R26
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_acv_hard_io_pads.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_acv_hard_io_pads.v|
+!i113 1
+R14
+R15
+R9
+vhps_sdram_p0_acv_hard_memphy
+R27
+!i10b 1
+!s100 YZmZZ30=2fY45]I4U[QfM1
+IkBRkz9@GP9FCG<6e`<3Ma1
+R3
+R0
+R4
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_acv_hard_memphy.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_acv_hard_memphy.v
+R20
+R5
+r1
+!s85 0
+31
+R26
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_acv_hard_memphy.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_acv_hard_memphy.v|
+!i113 1
+R14
+R15
+R9
+vhps_sdram_p0_acv_ldc
+R27
+!i10b 1
+!s100 SK2LP`?Ld8_6n1Ui2PFoz1
+I4K6Z<AP1ClMfFWNoV=;gY3
+R3
+R0
+R4
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_acv_ldc.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_acv_ldc.v
+R40
+R5
+r1
+!s85 0
+31
+R26
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_acv_ldc.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_acv_ldc.v|
+!i113 1
+R14
+R15
+R9
+vhps_sdram_p0_altdqdqs
+R27
+!i10b 1
+!s100 Xk]PjMGV;<WQjf6YEGK3:1
+IJ?jBci<VlLQ`BROHgV]mi0
+R3
+R0
+R4
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_altdqdqs.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_altdqdqs.v
+R40
+R5
+r1
+!s85 0
+31
+R26
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_altdqdqs.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_altdqdqs.v|
+!i113 1
+R14
+R15
+R9
+vhps_sdram_p0_clock_pair_generator
+R27
+!i10b 1
+!s100 XFAX];RG805f0mE=G4m7f3
+I:U?<l2M@P=9JcNJUD6?ca1
+R3
+R0
+R4
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_clock_pair_generator.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_clock_pair_generator.v
+R37
+R5
+r1
+!s85 0
+31
+R26
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_clock_pair_generator.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_clock_pair_generator.v|
+!i113 1
+R14
+R15
+R9
+vhps_sdram_p0_generic_ddio
+R27
+!i10b 1
+!s100 MEaB39e4Y6@9cRdAAXSbL3
+I:j7`2Z]f7=CZGADC7je[J0
+R3
+R0
+R4
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_generic_ddio.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_generic_ddio.v
+R40
+R5
+r1
+!s85 0
+31
+R26
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_generic_ddio.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_p0_generic_ddio.v|
+!i113 1
+R14
+R15
+R9
+vhps_sdram_pll
+R1
+R2
+!i10b 1
+!s100 U9abk]hQl`M=9NB[d=N6P0
+I5PdPTZZ<>B?NJXk3]O6de2
+R3
+!s105 hps_sdram_pll_sv_unit
+S1
+R0
+R4
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_pll.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_pll.sv
+R39
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_pll.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/hps_sdram_pll.sv|
+!i113 1
+R7
+R8
+R9
+vnios_hps_system_hps_0
+R16
+!i10b 1
+!s100 AR7PlHkCW6=JeHz]>BLLk0
+IR[?e:hRIZc=b6bj4YOOLW3
+R3
+R0
+R11
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_hps_0.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_hps_0.v
+L0 9
+R5
+r1
+!s85 0
+31
+R17
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_hps_0.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_hps_0.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_hps_0_hps_io
+R16
+!i10b 1
+!s100 >Tm:SSRL5:=VX55R0`eHU2
+IFBNCK@FG:=XFOO3oZaRHJ2
+R3
+R0
+R19
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_hps_0_hps_io.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_hps_0_hps_io.v
+L0 9
+R5
+r1
+!s85 0
+31
+R17
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_hps_0_hps_io.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_hps_0_hps_io.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_irq_mapper
+R1
+R27
+!i10b 1
+!s100 C74chTI4MT?5TfK^ZgFzN0
+IOLX_>3[hZ?OhXSIk:4KT41
+R3
+!s105 nios_hps_system_irq_mapper_sv_unit
+S1
+R0
+R28
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_irq_mapper.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_irq_mapper.sv
+L0 31
+R5
+r1
+!s85 0
+31
+R26
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_irq_mapper.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_irq_mapper.sv|
+!i113 1
+R7
+R8
+R9
+vnios_hps_system_jtag_uart_0
+R10
+!i10b 1
+!s100 KPQzbWU@2kfBmOacb[d8n3
+IQ56cWN?A5bgk?MFcUeLV_0
+R3
+R0
+R11
+Z41 8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_jtag_uart_0.v
+Z42 FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_jtag_uart_0.v
+L0 331
+R5
+r1
+!s85 0
+31
+R13
+Z43 !s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_jtag_uart_0.v|
+Z44 !s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_jtag_uart_0.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_jtag_uart_0_scfifo_r
+R10
+!i10b 1
+!s100 `QcSF5LlF9`HMo]@mI0n?3
+I:iMC=H:>78`fCnOC`KFgn1
+R3
+R0
+R11
+R41
+R42
+L0 243
+R5
+r1
+!s85 0
+31
+R13
+R43
+R44
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_jtag_uart_0_scfifo_w
+R10
+!i10b 1
+!s100 :C`9J0:0DzfDmMA1GGVaD1
+IFgTXHY7bE9oI:8WE8f]UZ1
+R3
+R0
+R11
+R41
+R42
+L0 78
+R5
+r1
+!s85 0
+31
+R13
+R43
+R44
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_jtag_uart_0_sim_scfifo_r
+R10
+!i10b 1
+!s100 ?8]fCdDeCfhRSz@RfIiz=1
+I]ZIP?^z3jCPQG^_GcV0=63
+R3
+R0
+R11
+R41
+R42
+L0 164
+R5
+r1
+!s85 0
+31
+R13
+R43
+R44
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_jtag_uart_0_sim_scfifo_w
+R10
+!i10b 1
+!s100 AEL5m7A`>mzz3f`LYT6Qm3
+I<>bkGP[3_aT_9P@]dl8S93
+R3
+R0
+R11
+R41
+R42
+R20
+R5
+r1
+!s85 0
+31
+R13
+R43
+R44
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_mm_interconnect_0
+R18
+!i10b 1
+!s100 bJkN4QV5=8W74UgIU4F0a2
+IT>H?5CYBK:hSeE7gKPfn<3
+R3
+R0
+R28
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0.v
+L0 9
+R5
+r1
+!s85 0
+31
+R21
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_mm_interconnect_0_avalon_st_adapter
+R18
+!i10b 1
+!s100 4=TURPo^Aa4YdKAa;A@]]1
+IeA3NZNnD]hOKNjB@aSB<X3
+R3
+R0
+w1794322155
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_avalon_st_adapter.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_avalon_st_adapter.v
+L0 9
+R5
+r1
+!s85 0
+31
+R21
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_avalon_st_adapter.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_avalon_st_adapter.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_mm_interconnect_0_avalon_st_adapter_004
+R18
+!i10b 1
+!s100 Wabk4Eo6@XP1<N5PT6Ej]2
+I?Gn3NDMoGYV[iEDHE2gNk2
+R3
+R0
+w1794322156
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_avalon_st_adapter_004.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_avalon_st_adapter_004.v
+L0 9
+R5
+r1
+!s85 0
+31
+R21
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_avalon_st_adapter_004.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_avalon_st_adapter_004.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_mm_interconnect_0_avalon_st_adapter_004_error_adapter_0
+R1
+R27
+!i10b 1
+!s100 ZhK@2dF?T4lW5`EjRPH@93
+I[25HDHSK4RPI9FeMW4[B@1
+R3
+!s105 nios_hps_system_mm_interconnect_0_avalon_st_adapter_004_error_adapter_0_sv_unit
+S1
+R0
+R4
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_avalon_st_adapter_004_error_adapter_0.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_avalon_st_adapter_004_error_adapter_0.sv
+Z45 L0 66
+R5
+r1
+!s85 0
+31
+R26
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_avalon_st_adapter_004_error_adapter_0.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_avalon_st_adapter_004_error_adapter_0.sv|
+!i113 1
+R7
+R8
+R9
+vnios_hps_system_mm_interconnect_0_avalon_st_adapter_error_adapter_0
+R1
+R27
+!i10b 1
+!s100 B>aEc0c`T0^LX`8iAde7o2
+I[E1<P7]GBULZ6<1`C2`Jz2
+R3
+!s105 nios_hps_system_mm_interconnect_0_avalon_st_adapter_error_adapter_0_sv_unit
+S1
+R0
+R4
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_avalon_st_adapter_error_adapter_0.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_avalon_st_adapter_error_adapter_0.sv
+R45
+R5
+r1
+!s85 0
+31
+R26
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_avalon_st_adapter_error_adapter_0.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_avalon_st_adapter_error_adapter_0.sv|
+!i113 1
+R7
+R8
+R9
+vnios_hps_system_mm_interconnect_0_cmd_demux
+R1
+R35
+!i10b 1
+!s100 gR58e<N71f5=^hOl>=[]m0
+IKaBnC2UYiam5;Dbl<I6O?3
+R3
+!s105 nios_hps_system_mm_interconnect_0_cmd_demux_sv_unit
+S1
+R0
+R23
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_cmd_demux.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_cmd_demux.sv
+Z46 L0 43
+R5
+r1
+!s85 0
+31
+R36
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_cmd_demux.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_cmd_demux.sv|
+!i113 1
+R7
+R8
+R9
+vnios_hps_system_mm_interconnect_0_cmd_demux_001
+R1
+R35
+!i10b 1
+!s100 ?FLZ91IC;`V7BebA8_dh_2
+I4WEKnX2kFCJF`HfZMzlkV2
+R3
+!s105 nios_hps_system_mm_interconnect_0_cmd_demux_001_sv_unit
+S1
+R0
+R23
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_cmd_demux_001.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_cmd_demux_001.sv
+R46
+R5
+r1
+!s85 0
+31
+R36
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_cmd_demux_001.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_cmd_demux_001.sv|
+!i113 1
+R7
+R8
+R9
+vnios_hps_system_mm_interconnect_0_cmd_mux
+R1
+R22
+!i10b 1
+!s100 ZGGaBz<3hFKR]zSTFnzI=3
+IdYQ_;8[mUSAG23eKjn1^T0
+R3
+!s105 nios_hps_system_mm_interconnect_0_cmd_mux_sv_unit
+S1
+R0
+R23
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_cmd_mux.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_cmd_mux.sv
+Z47 L0 51
+R5
+r1
+!s85 0
+31
+R24
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_cmd_mux.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_cmd_mux.sv|
+!i113 1
+R7
+R8
+R9
+vnios_hps_system_mm_interconnect_0_cmd_mux_003
+R1
+R22
+!i10b 1
+!s100 [m9Mi^XlORY52>`B7H63g2
+I`YOekSd=LeHcGbc0WR]7k2
+R3
+!s105 nios_hps_system_mm_interconnect_0_cmd_mux_003_sv_unit
+S1
+R0
+R23
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_cmd_mux_003.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_cmd_mux_003.sv
+R47
+R5
+r1
+!s85 0
+31
+R24
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_cmd_mux_003.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_cmd_mux_003.sv|
+!i113 1
+R7
+R8
+R9
+vnios_hps_system_mm_interconnect_0_router
+R1
+R2
+!i10b 1
+!s100 c;mIFo2]]lN:8NEijXk@b1
+IQXVAzgP6OcONe`0m;[SE=0
+R3
+Z48 !s105 nios_hps_system_mm_interconnect_0_router_sv_unit
+S1
+R0
+R19
+Z49 8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_router.sv
+Z50 FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_router.sv
+Z51 L0 84
+R5
+r1
+!s85 0
+31
+R36
+Z52 !s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_router.sv|
+Z53 !s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_router.sv|
+!i113 1
+R7
+R8
+R9
+vnios_hps_system_mm_interconnect_0_router_001
+R1
+R35
+!i10b 1
+!s100 [@<hj[Mefon^;8GGARhd]1
+I@A?CzzI;]C@nanK1SmdVl2
+R3
+Z54 !s105 nios_hps_system_mm_interconnect_0_router_001_sv_unit
+S1
+R0
+R19
+Z55 8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_router_001.sv
+Z56 FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_router_001.sv
+R51
+R5
+r1
+!s85 0
+31
+R36
+Z57 !s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_router_001.sv|
+Z58 !s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_router_001.sv|
+!i113 1
+R7
+R8
+R9
+vnios_hps_system_mm_interconnect_0_router_001_default_decode
+R1
+R35
+!i10b 1
+!s100 1G0Q51<z8VA>MbZJP>H3T1
+IDLfTeWT]]5gITGz;>OG]73
+R3
+R54
+S1
+R0
+R19
+R55
+R56
+Z59 L0 45
+R5
+r1
+!s85 0
+31
+R36
+R57
+R58
+!i113 1
+R7
+R8
+R9
+vnios_hps_system_mm_interconnect_0_router_002
+R1
+R35
+!i10b 1
+!s100 =c^z^gacnH=zj?_@k[Iz73
+I_3aWBTS_WKNWkCNO;]I=60
+R3
+Z60 !s105 nios_hps_system_mm_interconnect_0_router_002_sv_unit
+S1
+R0
+R19
+Z61 8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_router_002.sv
+Z62 FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_router_002.sv
+R51
+R5
+r1
+!s85 0
+31
+R36
+Z63 !s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_router_002.sv|
+Z64 !s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_router_002.sv|
+!i113 1
+R7
+R8
+R9
+vnios_hps_system_mm_interconnect_0_router_002_default_decode
+R1
+R35
+!i10b 1
+!s100 FXi_[bSV6ES8VROU^bj6o3
+I]9HL8M41bng@d=o2?75;]1
+R3
+R60
+S1
+R0
+R19
+R61
+R62
+R59
+R5
+r1
+!s85 0
+31
+R36
+R63
+R64
+!i113 1
+R7
+R8
+R9
+vnios_hps_system_mm_interconnect_0_router_005
+R1
+R35
+!i10b 1
+!s100 ^N=63^0Yf=`PfY7_7SMiF2
+IAQ7MS[:6ToX:?;10PUj<71
+R3
+Z65 !s105 nios_hps_system_mm_interconnect_0_router_005_sv_unit
+S1
+R0
+R19
+Z66 8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_router_005.sv
+Z67 FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_router_005.sv
+R51
+R5
+r1
+!s85 0
+31
+R36
+Z68 !s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_router_005.sv|
+Z69 !s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_router_005.sv|
+!i113 1
+R7
+R8
+R9
+vnios_hps_system_mm_interconnect_0_router_005_default_decode
+R1
+R35
+!i10b 1
+!s100 UIc?aWjFzCUH]Ul3_Ro5E3
+IhFEKn?DRZGDeJe1IDZ2<h2
+R3
+R65
+S1
+R0
+R19
+R66
+R67
+R59
+R5
+r1
+!s85 0
+31
+R36
+R68
+R69
+!i113 1
+R7
+R8
+R9
+vnios_hps_system_mm_interconnect_0_router_006
+R1
+R35
+!i10b 1
+!s100 zPi9_gegfcjlELK=^z_Z30
+Ij6E;;W9o1><]H6N]N4>^a2
+R3
+Z70 !s105 nios_hps_system_mm_interconnect_0_router_006_sv_unit
+S1
+R0
+R19
+Z71 8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_router_006.sv
+Z72 FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_router_006.sv
+R51
+R5
+r1
+!s85 0
+31
+R36
+Z73 !s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_router_006.sv|
+Z74 !s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_router_006.sv|
+!i113 1
+R7
+R8
+R9
+vnios_hps_system_mm_interconnect_0_router_006_default_decode
+R1
+R35
+!i10b 1
+!s100 PH]UFc9PXZU67?Ac^nYPn3
+ILd08SL_dA5m^P0id:b:o<2
+R3
+R70
+S1
+R0
+R19
+R71
+R72
+R59
+R5
+r1
+!s85 0
+31
+R36
+R73
+R74
+!i113 1
+R7
+R8
+R9
+vnios_hps_system_mm_interconnect_0_router_default_decode
+R1
+R2
+!i10b 1
+!s100 Xgf<88PW6`hO75T]b1@2>3
+I00eM9V1S4T9]2;K9Nf;Xz2
+R3
+R48
+S1
+R0
+R19
+R49
+R50
+R59
+R5
+r1
+!s85 0
+31
+R36
+R52
+R53
+!i113 1
+R7
+R8
+R9
+vnios_hps_system_mm_interconnect_0_rsp_demux
+R1
+R22
+!i10b 1
+!s100 nBD_aTO9b7CWN=jGaXH>f2
+I9oO:@cS6m?l?bed?f9N621
+R3
+!s105 nios_hps_system_mm_interconnect_0_rsp_demux_sv_unit
+S1
+R0
+R23
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_rsp_demux.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_rsp_demux.sv
+R46
+R5
+r1
+!s85 0
+31
+R24
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_rsp_demux.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_rsp_demux.sv|
+!i113 1
+R7
+R8
+R9
+vnios_hps_system_mm_interconnect_0_rsp_mux
+R1
+R22
+!i10b 1
+!s100 LkQLK2H4SW_D;j:]1mmUf2
+IDQd1X4PgbH^FlV^MJ>AM>3
+R3
+!s105 nios_hps_system_mm_interconnect_0_rsp_mux_sv_unit
+S1
+R0
+R23
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_rsp_mux.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_rsp_mux.sv
+R47
+R5
+r1
+!s85 0
+31
+R24
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_rsp_mux.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_rsp_mux.sv|
+!i113 1
+R7
+R8
+R9
+vnios_hps_system_mm_interconnect_0_rsp_mux_001
+R1
+R22
+!i10b 1
+!s100 `0NH0IC3YmLgi;glN=;2N0
+ISG`;a3nK1DdRhB^g8@e2P1
+R3
+!s105 nios_hps_system_mm_interconnect_0_rsp_mux_001_sv_unit
+S1
+R0
+R23
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_rsp_mux_001.sv
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_rsp_mux_001.sv
+R47
+R5
+r1
+!s85 0
+31
+R24
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_rsp_mux_001.sv|
+!s90 -reportprogress|300|-sv|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_mm_interconnect_0_rsp_mux_001.sv|
+!i113 1
+R7
+R8
+R9
+vnios_hps_system_nios2_qsys_0
+R10
+!i10b 1
+!s100 h2[PeQFfEgDNE]@mDZ`L`3
+ICiORVgWTZP0[g@NU8KTUH2
+R3
+R0
+Z75 w1794322111
+Z76 8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios2_qsys_0.v
+Z77 FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios2_qsys_0.v
+L0 3188
+R5
+r1
+!s85 0
+31
+R13
+Z78 !s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios2_qsys_0.v|
+Z79 !s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios2_qsys_0.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_jtag_debug_module_sysclk
+R10
+!i10b 1
+!s100 9XoCXb9I?ZkQ]iNjRe9He3
+I=B8]VJfE1[:aZ@0@BADIM3
+R3
+R0
+R75
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios2_qsys_0_jtag_debug_module_sysclk.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios2_qsys_0_jtag_debug_module_sysclk.v
+R20
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios2_qsys_0_jtag_debug_module_sysclk.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios2_qsys_0_jtag_debug_module_sysclk.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_jtag_debug_module_tck
+R10
+!i10b 1
+!s100 62B3iTk4ld@>ZbM1]a_f73
+IGQZC_`RGe:izI]a:I4^eY3
+R3
+R0
+R75
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios2_qsys_0_jtag_debug_module_tck.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios2_qsys_0_jtag_debug_module_tck.v
+R20
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios2_qsys_0_jtag_debug_module_tck.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios2_qsys_0_jtag_debug_module_tck.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_jtag_debug_module_wrapper
+R10
+!i10b 1
+!s100 N7eR]czB?Kaa5kb[1U3C63
+IRAUc7KDd_aIFe460cf3^[1
+R3
+R0
+R75
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios2_qsys_0_jtag_debug_module_wrapper.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios2_qsys_0_jtag_debug_module_wrapper.v
+R20
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios2_qsys_0_jtag_debug_module_wrapper.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios2_qsys_0_jtag_debug_module_wrapper.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_nios2_avalon_reg
+R10
+!i10b 1
+!s100 ^W@f6BL`KDA7WZL8lKo@K0
+IAVEXg@kKiEQWKVj5]zo?h3
+R3
+R0
+R75
+R76
+R77
+L0 543
+R5
+r1
+!s85 0
+31
+R13
+R78
+R79
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_nios2_oci
+R10
+!i10b 1
+!s100 ZGA@:C<D1g:>o:bX;GRVF0
+IFbz5JSah?5cOcYhLC9EE41
+R3
+R0
+R75
+R76
+R77
+L0 2679
+R5
+r1
+!s85 0
+31
+R13
+R78
+R79
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_nios2_oci_break
+R10
+!i10b 1
+!s100 LWj;=djJ9B7_Q>9oNF[Ba2
+Ic_91g2zd@UF6j@MNGW4B_0
+R3
+R0
+R75
+R76
+R77
+L0 636
+R5
+r1
+!s85 0
+31
+R13
+R78
+R79
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_nios2_oci_compute_input_tm_cnt
+R10
+!i10b 1
+!s100 NXg0daBj7FL:0hjDza`O42
+ICVE]@T;S=;cY`;gNj;l7b0
+R3
+R0
+R75
+R76
+R77
+L0 1812
+R5
+r1
+!s85 0
+31
+R13
+R78
+R79
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_nios2_oci_dbrk
+R10
+!i10b 1
+!s100 @H9LoCMZXOBEgR;:>Q;1Q0
+IfVW48GBR1EAT=Tb9@HQ]60
+R3
+R0
+R75
+R76
+R77
+L0 1138
+R5
+r1
+!s85 0
+31
+R13
+R78
+R79
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_nios2_oci_debug
+R10
+!i10b 1
+!s100 1;hYWamJZ38@_0OK0II5]3
+IVMj@ONm_0j?bXXaY`]Zkl2
+R3
+R0
+R75
+R76
+R77
+L0 153
+R5
+r1
+!s85 0
+31
+R13
+R78
+R79
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_nios2_oci_dtrace
+R10
+!i10b 1
+!s100 ]cGX0k^<UNBJ6VLY^a1>=3
+I1DEO^_E_c4T1d@:6a^`Vz2
+R3
+R0
+R75
+R76
+R77
+L0 1717
+R5
+r1
+!s85 0
+31
+R13
+R78
+R79
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_nios2_oci_fifo
+R10
+!i10b 1
+!s100 dGN`j^J56UIInY[WZSBBh0
+I:8kfo]4WQf=:SJ`a[zg]m3
+R3
+R0
+R75
+R76
+R77
+L0 1974
+R5
+r1
+!s85 0
+31
+R13
+R78
+R79
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_nios2_oci_fifo_cnt_inc
+R10
+!i10b 1
+!s100 dlKP_:Z:jJbo:2@HSzX;_0
+IN?=:2Y89mHXMWEYkc[4E61
+R3
+R0
+R75
+R76
+R77
+L0 1927
+R5
+r1
+!s85 0
+31
+R13
+R78
+R79
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_nios2_oci_fifo_wrptr_inc
+R10
+!i10b 1
+!s100 QFNol]YH=@j29>lmdBE?`3
+I^S9^Z4TUA=08:Q9Y0DPG02
+R3
+R0
+R75
+R76
+R77
+L0 1884
+R5
+r1
+!s85 0
+31
+R13
+R78
+R79
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_nios2_oci_im
+R10
+!i10b 1
+!s100 ojfkhiFD8kkA3enQz9RlX1
+I>MEWGIVkS@8e04a5^c@D;3
+R3
+R0
+R75
+R76
+R77
+L0 2545
+R5
+r1
+!s85 0
+31
+R13
+R78
+R79
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_nios2_oci_itrace
+R10
+!i10b 1
+!s100 cgLlm0GYY3>RDF@[WC9_e1
+IEC0_@Pko6XmhbIjn?IzQh0
+R3
+R0
+R75
+R76
+R77
+L0 1325
+R5
+r1
+!s85 0
+31
+R13
+R78
+R79
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_nios2_oci_pib
+R10
+!i10b 1
+!s100 ;OW0Af2bzl@ZDfVhJo4CA0
+IdBN49>oL_3J0SP6^Z:BVT3
+R3
+R0
+R75
+R76
+R77
+L0 2476
+R5
+r1
+!s85 0
+31
+R13
+R78
+R79
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_nios2_oci_td_mode
+R10
+!i10b 1
+!s100 zYFQ<[ziS9JKJn^cNKRZ50
+IPU`LAQeI]19l?f@69>k?]0
+R3
+R0
+R75
+R76
+R77
+L0 1649
+R5
+r1
+!s85 0
+31
+R13
+R78
+R79
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_nios2_oci_xbrk
+R10
+!i10b 1
+!s100 oVzjFkY<PDOmK@]XHTBFT3
+I?gk<kfRM_69PEjQ79Q;433
+R3
+R0
+R75
+R76
+R77
+L0 931
+R5
+r1
+!s85 0
+31
+R13
+R78
+R79
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_nios2_ocimem
+R10
+!i10b 1
+!s100 S7mEGL64;9g>NSHF51T:^2
+IX39I9:U2YSG?U3F=D>IVI2
+R3
+R0
+R75
+R76
+R77
+L0 359
+R5
+r1
+!s85 0
+31
+R13
+R78
+R79
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_nios2_performance_monitors
+R10
+!i10b 1
+!s100 ^9Jf[Fjd18Y9e?14lFj_n0
+ISzQRof93cJne>>ITQOgEb2
+R3
+R0
+R75
+R76
+R77
+L0 2662
+R5
+r1
+!s85 0
+31
+R13
+R78
+R79
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_oci_test_bench
+R10
+!i10b 1
+!s100 JaG[bSVf1:Ra?j`39zV;B1
+I_7V[=]EbT<0`bh8AFZJ6`2
+R3
+R0
+R75
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios2_qsys_0_oci_test_bench.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios2_qsys_0_oci_test_bench.v
+R20
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios2_qsys_0_oci_test_bench.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios2_qsys_0_oci_test_bench.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_ociram_sp_ram_module
+R10
+!i10b 1
+!s100 [2DJ4L8H8aVKKnJmDR5]<0
+I66@C0CJhicG@FD]1zMf4^0
+R3
+R0
+R75
+R76
+R77
+L0 295
+R5
+r1
+!s85 0
+31
+R13
+R78
+R79
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_register_bank_a_module
+R10
+!i10b 1
+!s100 K;Tm=?BQJCEP_4kaC7f7K2
+IE^VRnSEZEUALkBCiQTbMC1
+R3
+R0
+R75
+R76
+R77
+R20
+R5
+r1
+!s85 0
+31
+R13
+R78
+R79
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_register_bank_b_module
+R10
+!i10b 1
+!s100 >f02d4AO3=ii[^^aUgA7z0
+IcBM_2[5LnKQ64M0g=Jz4?2
+R3
+R0
+R75
+R76
+R77
+L0 87
+R5
+r1
+!s85 0
+31
+R13
+R78
+R79
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios2_qsys_0_test_bench
+R10
+!i10b 1
+!s100 EG7cS_AH5G@jg=7VGTnAd2
+Ib=aiK[5^K>R:[c>S95N1;1
+R3
+R0
+R75
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios2_qsys_0_test_bench.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios2_qsys_0_test_bench.v
+R20
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios2_qsys_0_test_bench.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios2_qsys_0_test_bench.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios_7seg
+R10
+!i10b 1
+!s100 hclj]84nV8SG9lioBe_KT3
+IZW>_AKcdJF_9ALLe<4M9[3
+R3
+R0
+R75
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_7seg.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_7seg.v
+R20
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_7seg.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_7seg.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios_buttons
+Z80 !s110 1794344255
+!i10b 1
+!s100 _d9E2PlHK9JhMHFeKV?3Y0
+IL6dECi`SDHf5E[Qk6Xo031
+R3
+R0
+R75
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_buttons.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_buttons.v
+R20
+R5
+r1
+!s85 0
+31
+Z81 !s108 1794344255.000000
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_buttons.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_buttons.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios_header_conn
+R80
+!i10b 1
+!s100 W0@5g<b7YRPW8mC`dBM9`0
+IobCO@_H?SLmKAH:^?0YgA0
+R3
+R0
+Z82 w1794322112
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_header_conn.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_header_conn.v
+R20
+R5
+r1
+!s85 0
+31
+R81
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_header_conn.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_header_conn.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios_i2cclk
+R80
+!i10b 1
+!s100 mH3ce?1YC9jcHBN^gUTi33
+IM8UXYP]h[ezePnUM5Q;^o1
+R3
+R0
+R82
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_i2cclk.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_i2cclk.v
+R20
+R5
+r1
+!s85 0
+31
+R81
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_i2cclk.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_i2cclk.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios_i2cdat
+R80
+!i10b 1
+!s100 3FO17bmjRL@o4`=k>=e=H3
+I@0N_bXGA3CJY6Z55@>Jc`1
+R3
+R0
+R82
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_i2cdat.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_i2cdat.v
+R20
+R5
+r1
+!s85 0
+31
+R81
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_i2cdat.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_i2cdat.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios_leds
+R80
+!i10b 1
+!s100 KZQQHe?Kg:F<FmH]67A>Z0
+I^L90PoPhkUdS[UiB88EGD2
+R3
+R0
+R82
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_leds.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_leds.v
+R20
+R5
+r1
+!s85 0
+31
+R81
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_leds.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_leds.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios_oscdivisor
+R80
+!i10b 1
+!s100 70?gDXCJeB9nh^ZDfC]4e1
+IY;;Iz9Oh4fLU?aN@3kIlR1
+R3
+R0
+Z83 w1794322113
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_oscdivisor.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_oscdivisor.v
+R20
+R5
+r1
+!s85 0
+31
+R81
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_oscdivisor.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_oscdivisor.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios_switches
+R80
+!i10b 1
+!s100 =];5zNW;9HzAo_20e7MUI1
+Iokh7=0:>g@LZISdAA9KaL3
+R3
+R0
+R83
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_switches.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_switches.v
+R20
+R5
+r1
+!s85 0
+31
+R81
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_switches.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_switches.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_nios_uartrx
+R80
+!i10b 1
+!s100 4RmiJYS1lo`ZU=nD:<Nag2
+I_d[zW?VCGoozUfb^QAKmd3
+R3
+R0
+R83
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_uartrx.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_uartrx.v
+R20
+R5
+r1
+!s85 0
+31
+R81
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_uartrx.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_nios_uartrx.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_pll_0
+R80
+!i10b 1
+!s100 TD8zFl8[gQY9k7Nkb3hcc3
+I2gnZS?hTdbYznWNOD[NSK3
+R3
+R0
+R83
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_pll_0.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_pll_0.v
+L0 2
+R5
+r1
+!s85 0
+31
+R81
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_pll_0.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_pll_0.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_pll_1
+R80
+!i10b 1
+!s100 _30ij4@H=S6]2o:GDoLD53
+I=9R>I=]kMKdnES]dUd[L=1
+R3
+R0
+R83
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_pll_1.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_pll_1.v
+L0 2
+R5
+r1
+!s85 0
+31
+R81
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_pll_1.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_pll_1.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_sdram_controller_0
+R80
+!i10b 1
+!s100 deLaC13_UHU2`n``L]Re01
+I`0j5ecBjm4kg7^WB?UN1Y2
+R3
+R0
+Z84 w1794322114
+Z85 8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_sdram_controller_0.v
+Z86 FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_sdram_controller_0.v
+L0 159
+R5
+r1
+!s85 0
+31
+R81
+Z87 !s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_sdram_controller_0.v|
+Z88 !s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_sdram_controller_0.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_sdram_controller_0_input_efifo_module
+R80
+!i10b 1
+!s100 ^J^;G1;Of@D<>4<TeL>Qg1
+IR`M:^U6f^i`a2dXJbULO00
+R3
+R0
+R84
+R85
+R86
+R20
+R5
+r1
+!s85 0
+31
+R81
+R87
+R88
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_spi_0
+R80
+!i10b 1
+!s100 _>DSd_fJ1K26n3k[Hidoz1
+I<E>U=XSc[V`59g^SbeFUj1
+R3
+R0
+R84
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_spi_0.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_spi_0.v
+L0 41
+R5
+r1
+!s85 0
+31
+R21
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_spi_0.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_spi_0.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_sysid_qsys_0
+R18
+!i10b 1
+!s100 zHP=]LNQGUN>g<I`_YBhO3
+IA51WW>XN2FgKFXTbT<G^e3
+R3
+R0
+R84
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_sysid_qsys_0.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_sysid_qsys_0.v
+R38
+R5
+r1
+!s85 0
+31
+R21
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_sysid_qsys_0.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_sysid_qsys_0.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_timer_0
+R18
+!i10b 1
+!s100 1zd7l?DKl8<nNe0iPC`>f1
+I4V7DQoOC>al=TAUBDafbj0
+R3
+R0
+R84
+8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_timer_0.v
+FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_timer_0.v
+R20
+R5
+r1
+!s85 0
+31
+R21
+!s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_timer_0.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_timer_0.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_uart_0
+R18
+!i10b 1
+!s100 ^bdC9:^?jVJI@f7HIXV<F0
+I]V0OEGYMIK`lk<olJHG3D2
+R3
+R0
+Z89 w1794322115
+Z90 8C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_uart_0.v
+Z91 FC:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_uart_0.v
+L0 822
+R5
+r1
+!s85 0
+31
+R21
+Z92 !s107 C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_uart_0.v|
+Z93 !s90 -reportprogress|300|-vlog01compat|-work|nios_hps_system|+incdir+C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules|C:/Users/User/Desktop/Ronald/PoliTO/EFES/Lab02/uarthwsw/nios_hps_system/synthesis/submodules/nios_hps_system_uart_0.v|
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_uart_0_regs
+R18
+!i10b 1
+!s100 ]h0Ok2^KdRj;jJB0D1Kn33
+Ia]]C0b_6I::l<@@06mZ?=3
+R3
+R0
+R89
+R90
+R91
+L0 565
+R5
+r1
+!s85 0
+31
+R21
+R92
+R93
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_uart_0_rx
+R18
+!i10b 1
+!s100 e@]l`ka5cgGCa`Ob3PdHm0
+I<6]TbVX2NI;f:8I<?aklN2
+R3
+R0
+R89
+R90
+R91
+L0 289
+R5
+r1
+!s85 0
+31
+R21
+R92
+R93
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_uart_0_rx_stimulus_source
+R18
+!i10b 1
+!s100 Jfm[<`6TZNSLRYzX?SjY?0
+IP7_5mJZfZ6ImW8z7HCiC_1
+R3
+R0
+R89
+R90
+R91
+L0 195
+R5
+r1
+!s85 0
+31
+R21
+R92
+R93
+!i113 1
+R14
+R15
+R9
+vnios_hps_system_uart_0_tx
+R18
+!i10b 1
+!s100 G4oEoH>WKIQj[oDL_U2nF2
+IQhU0a=703Dg>X;W00bGFJ0
+R3
+R0
+R89
+R90
+R91
+R20
+R5
+r1
+!s85 0
+31
+R21
+R92
+R93
+!i113 1
+R14
+R15
+R9

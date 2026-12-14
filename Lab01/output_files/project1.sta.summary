@@ -1,0 +1,21 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1100mV 85C Model Setup 'n/a'
+Slack : -1.234
+TNS   : -1.234
+
+Type  : Slow 1100mV 0C Model Setup 'n/a'
+Slack : -0.928
+TNS   : -0.928
+
+Type  : Fast 1100mV 85C Model Setup 'n/a'
+Slack : 0.687
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Setup 'n/a'
+Slack : 0.909
+TNS   : 0.000
+
+------------------------------------------------------------

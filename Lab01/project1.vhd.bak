@@ -1,0 +1,16 @@
+library ieee;
+use ieee.std_logic_1164.all;
+
+entity projectl is
+	port (
+		a, b: in std_logic;
+		y: out std_logic
+	);
+end entity projectl;
+
+architecture rtl of projectl is
+begin
+
+	y <= a and b;
+	
+end architecture rtl;
